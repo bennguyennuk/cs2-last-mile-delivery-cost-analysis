@@ -1,0 +1,13 @@
+# Power BI files and source data
+*.pbix
+*.csv
+*.xlsx
+*.xls
+
+# Private working files
+*_CV_evidence.md
+.env
+
+# Original files in the root folder
+/*.pdf
+/*.sql
