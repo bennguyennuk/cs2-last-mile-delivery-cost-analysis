@@ -1,6 +1,6 @@
 # Last Mile Delivery Cost Analysis
 
-This is a mentored data analytics case study.
+This is a data analytics case study based on a training dataset.
 It was completed between November 2026 and December 2026.
 The analysis uses SQL on PostgreSQL, Power BI and DAX.
 
@@ -195,7 +195,7 @@ The window function `lag()` gives the change between the two periods.
 
 ## Notes on data
 
-The dataset belongs to a mentored data analytics programme.
+The dataset was supplied for training purposes.
 It is not included in this repository.
 The Power BI file is not included either.
 The data describes a training scenario, not a real company.
